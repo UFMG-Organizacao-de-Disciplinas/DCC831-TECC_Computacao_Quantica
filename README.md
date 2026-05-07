@@ -1,1 +1,1 @@
-# DCC831-TECC_Computa-o_Quantica
+# DCC831-TECC_Computacao_Quantica
